@@ -1,0 +1,79 @@
+
+
+
+.right-img {
+    max-width: 300px;
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Caption under image */
+.caption {
+    display: grid;
+    justify-content: center;
+    font-size: 13px;
+    color: #555;
+    margin-top: 6px;
+    text-align: justify;          /* TEXT STRAIGHT-AH ALIGN AAGUM */
+    text-justify: inter-word; 
+}
+
+/* Blue right-side small link */
+.blue-link {
+    color: #23408F;
+    font-size: 14px;
+    display: inline-block;
+    margin-top: 5px;
+    text-decoration: underline;
+    text-align: justify;          /* TEXT STRAIGHT-AH ALIGN AAGUM */
+    text-justify: inter-word; 
+}
+
+/* Text paragraph style */
+.storm-para {
+    font-family: 'Poppins';
+    font-size: 18px;
+    line-height: 30px;
+    color: #222;
+    text-align: justify;          /* TEXT STRAIGHT-AH ALIGN AAGUM */
+    text-justify: inter-word; 
+}
+.storm-para1 {
+    font-family: 'Poppins';
+    font-size: 18px;
+    line-height: 30px;
+    color: #222;
+    text-align: justify;          /* TEXT STRAIGHT-AH ALIGN AAGUM */
+    text-justify: inter-word; 
+}
+.storm-para2 {
+    font-family: 'Poppins';
+    font-size: 18px;
+    line-height: 30px;
+    color: #222;
+    text-align: justify;          /* TEXT STRAIGHT-AH ALIGN AAGUM */
+    text-justify: inter-word; 
+}
+.storm-para3 {
+    font-family: 'Poppins';
+    font-size: 18px;
+    line-height: 30px;
+    color: #222;
+    text-align: justify;          /* TEXT STRAIGHT-AH ALIGN AAGUM */
+    text-justify: inter-word; 
+}
+.storm-para4 {
+    font-family: 'Poppins';
+    font-size: 18px;
+    line-height: 30px;
+    color: #222;
+    text-align: justify;          /* TEXT STRAIGHT-AH ALIGN AAGUM */
+    text-justify: inter-word; 
+}
+
+/* Responsive adjustments */
+@media(max-width:768px){
+    .number-circle {
+        margin-right: 10px;
+    }
+}
